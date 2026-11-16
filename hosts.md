@@ -4,7 +4,7 @@ title: Potential STSM hosts
 
 A Short-Term Scientific Mission (STSM) is a visit to a host organization in another country to carry out a specific piece of work. INDoS provides [grants](/grants) to funancially support STSMs. The organizations listed below explicitly indicated that they welcome STSM visitors to work on specific projects. You can contact the host to discuss a possible project prior to applying for a grant.
 
-STSMs visits are in principle possible to all INDoS [member](/members) organizations. If you would like your organization and/or project to be listed on this page, please submit a pull request to the [GitHub repository](https://github.com/indos-costaction/indos-costaction.github.io/) or contact Mathew Abrams (<mathew@incf.org>).
+STSMs visits are in principle possible to all INDoS [member](/members) organizations. If you would like **your organization and/or project to be listed on this page**, please submit a pull request to the [GitHub repository](https://github.com/indos-costaction/indos-costaction.github.io/blob/main/_data/hosts.yml) or send your description to Mathew Abrams (<mathew@incf.org>).
 
 <div class="hosts-list">
 {% for host in site.data.hosts %}

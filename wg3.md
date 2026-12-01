@@ -4,13 +4,7 @@ title: WG3 - Automated Preprocessing Pipelines
 
 ## WG3: Automated Preprocessing Pipelines
 
-Preprocessing is a critical step in preparing neuroimaging data for analysis, but
-current practices are often *ad hoc* and poorly documented. Working Group 3 (WG3) 
-aims to map out the body of established preprocessing procedures to enhance transparency,
-reproducibility, and interoperability. Focusing initially on EEG and MEG, and drawing
-on established MRI practice, the Group defines best practices and documentation
-standards for preprocessing pipelines. The outcome is clearer, more reusable pipelines
-that support consistent and trustworthy analyses across research sites.
+How can we make neuroscience preprocessing workflows more transparent, reproducible and easier for researchers to navigate? INDoS Working Group 3 is bringing together expertise across neuroimaging modalities to examine existing preprocessing tools and workflows, understand current practices around preprocessing and provenance, and develop practical training resources.
 
 Questions? See the [contact page](/contact) or write to the WG3 mailing list.
 
@@ -25,18 +19,27 @@ Questions? See the [contact page](/contact) or write to the WG3 mailing list.
 {% endfor %}
 </div>
 
-### Task forces
+## Task forces
 
-- **TF1 — Inventory of tools and workflows.** A taxonomy and survey of preprocessing
-  tools and workflows across modalities. Led by Friedrich Carrle.
-- **TF2 — Literature review on preprocessing and provenance.** A pre-registered
-  systematic review of preprocessing practices and how they are reported.
-- **TF3 — Training materials.** Preprocessing training resources for the community,
-  led by Başak Esin Köktürk Güzel.
+### TF1: Inventory of tools and workflows
 
-### Activities
+_Led by Friedrich Carrle._
 
-#### Federated Journal Club
+Developing an expert-informed inventory of preprocessing tools and workflows across neuroimaging modalities. The task force is considering how tools can be meaningfully organized—for example, by modality, processing stage or type of artifact correction—and what researchers need to know to select and use them effectively. The aim is to go beyond simply listing available software by adding expert descriptions and practical information that can help researchers navigate the preprocessing landscape.
+
+### TF2: Literature review on preprocessing and provenance
+
+Reviewing the scientific literature to understand how preprocessing methods and provenance are currently described and reported across neuroscience. The task force is developing the scope and methodology for a structured review, including common questions across modalities as well as modality-specific analyses. The work is expected to include preregistration and independent review of the literature Expertise across MRI, fMRI, EEG and other modalities is particularly valuable as the review teams develop.
+
+### TF3: Training materials
+
+_Led by Başak Esin Köktürk Güzel._
+
+Developing practical training resources linked to the INDoS Training Workshop, with an initial focus on MRI and EEG preprocessing. The task force is exploring different levels of training, existing resources that can be reused or adapted, and how standardized and reproducible pipelines can be incorporated into neuroscience training.
+
+## Activities
+
+### Federated Journal Club
 
 The **Federated Journal Club** is a trainee-oriented reading activity, transversal
 across WG3's Task Forces, in which participants collaboratively read and critically

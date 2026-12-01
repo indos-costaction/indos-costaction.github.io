@@ -29,8 +29,14 @@
       url: /wg5
       match: wg5
 - title: Grants
-  url: /grants
   match: grants
+  children:
+    - title: Grants
+      url: /grants
+      match: grants
+    - title: Impact
+      url: /impact
+      match: impact
 - title: Hosts
   url: /hosts
   match: hosts

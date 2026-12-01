@@ -4,7 +4,9 @@ title: WG2 - Metadata
 
 ## WG2: Metadata
 
-WG2 is dedicated to improving the way neuroimaging data and experimental information are described and annotated. Metadata plays a crucial role in making data findable, interoperable, and reusable, but current practices are often inconsistent or incomplete. This Working Group will extend and refine existing standards, such as BIDS, and foster collaboration between metadata developers, software tool creators, and researchers. By improving metadata practices, WG2 will make it easier to discover, understand, and reuse neuroimaging datasets across research groups and disciplines.
+How can we make neuroscience data easier to describe, share, understand and reuse? INDoS Working Group 2 is addressing this challenge through five task forces focused on improving the use of **[BIDS](https://bids.neuroimaging.io) (Brain Imaging Data Structure)** and the metadata surrounding neuroscience datasets.
+
+Questions? See the [contact page](/contact) or write to the WG2 mailing list.
 
 ### Coordination
 
@@ -17,10 +19,26 @@ WG2 is dedicated to improving the way neuroimaging data and experimental informa
 {% endfor %}
 </div>
 
-### Task forces
+## Task forces
 
-- BIDS outreach and augmentation
-- Creation of guidelines on how to best make use of BIDS
-- Tool alignment - primarily tools that support creation of BIDS-compliant datasets or that work with BIDS-compliant datasets
-- Demonstrator datasets
-- Training materials
+### TF1: BIDS outreach and augmentation
+
+Identifying, consolidating and curating known metadata issues and useful community resources to help strengthen the use of BIDS.
+
+### TF2: Creation of guidelines on how to best make use of BIDS
+
+Developing practical guidance to help researchers make effective and consistent use of BIDS.
+
+### TF3: Tool alignment - primarily tools that support creation of BIDS-compliant datasets or that work with BIDS-compliant datasets
+
+_Led by Karel Mauricio Lopez Vilaret._
+
+Exploring alignment between tools that support the creation of BIDS-compliant datasets and tools that work with BIDS data, including ongoing work around BIDS Manager.
+
+### TF4: Demonstrator datasets
+
+Developing example datasets that can demonstrate good practice and support adoption.
+
+### TF5: Training materials
+
+Developing modular training resources covering both modality-general and modality-specific aspects of BIDS and metadata.

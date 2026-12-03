@@ -9,6 +9,25 @@
 #   kind: Theory | Practice | Plenary
 #   materials: list of {label, url}
 #   pending: true when the presenter has not shared the materials yet
+# projects: one feature per participant project from the personal projects session
+#   (Block 6). app: where the project runs; page: its landing page, served on release;
+#   doi: the Zenodo concept DOI.
+
+projects:
+  - title: IC Trainer
+    subtitle: learn to classify EEG independent components
+    author: Marta Navarro Bernad
+    affiliation: "Paris Brain Institute (ICM), Sorbonne Université, Paris"
+    summary: >-
+      An interactive web app that teaches you to tell neural components from blinks, eye
+      movements, muscle, bad channels and rare events before removing artifacts, following
+      the practical guide by Chaumon, Bishop and Busch (2015). It gives feedback on every
+      choice, and scores a full-dataset review against SASICA-style automated measures.
+      It runs in the browser, with nothing to install.
+    app: https://www.indos-costaction.eu/wg3-ts2026-navarro/trainer/
+    page: https://www.indos-costaction.eu/wg3-ts2026-navarro/
+    repo: https://github.com/indos-costaction/wg3-ts2026-navarro
+    doi: 10.5281/zenodo.23222385
 
 repositories:
   - presenter: Oscar Esteban
@@ -214,6 +233,9 @@ days:
           - time: "14:20-16:35"
             kind: Practice
             title: Project work
+            materials:
+              - label: Participant projects
+                url: "#participant-projects"
           - time: "16:35-17:25"
             kind: Practice
             title: Project results presentation
